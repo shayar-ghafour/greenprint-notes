@@ -99,6 +99,81 @@
     "pdf": ""
   },
   {
+    "file": "disaster-conflict-surgery.html",
+    "title": "Disaster and Conflict Surgery",
+    "subtitle": "Mass casualty triage, the epidemiology of disasters, crush syndrome and blast injury, and the principles of war surgery — wound ballistics, wound excision and delayed closure, damage control, massive transfusion and the ethics of scarce resources — Bailey &amp; Love 28e, Chapters 33–34.",
+    "breadcrumb": "trauma / disaster &amp; conflict",
+    "sections": [
+      "1. Definitions and Magnitude",
+      "2. Triage",
+      "3. Crush Syndrome and Rhabdomyolysis",
+      "4. Blast Injury",
+      "5. Principles of War Surgery",
+      "6. Wound Ballistics",
+      "7. Damage Control and Massive Transfusion in Austere Settings",
+      "8. Medical Support Roles and Evacuation",
+      "9. Handover and Documentation",
+      "10. Emergency Planning and Preparedness",
+      "11. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "extremity-trauma.html",
+    "title": "Extremity Trauma and Fracture Management",
+    "subtitle": "Describing and classifying fractures, the biology of bone healing, conservative versus operative treatment, open fractures and the Gustilo–Anderson grade, compartment syndrome, vascular injury and the paediatric fracture patterns that must not be missed — Bailey &amp; Love 28e, Chapter 32.",
+    "breadcrumb": "trauma / extremities",
+    "sections": [
+      "1. Describing a Fracture",
+      "2. Bone Healing",
+      "3. Principles of Treatment",
+      "4. Open Fractures",
+      "5. Compartment Syndrome",
+      "6. Vascular Injury",
+      "7. Specific Fractures",
+      "8. Paediatric Fractures",
+      "9. Amputation and Rehabilitation",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "head-injury-spine-trauma.html",
+    "title": "Traumatic Brain Injury and Spinal Trauma",
+    "subtitle": "GCS and the classification of head injury, primary and secondary brain injury, ICP and cerebral perfusion pressure, the haematomas that must be evacuated, and the parallel chapter on spinal column and cord injury — ASIA grading, cord syndromes, neurogenic versus spinal shock and the principles of immobilisation and fixation — Bailey &amp; Love 28e, Chapters 28 and 30.",
+    "breadcrumb": "trauma / neurotrauma",
+    "sections": [
+      "1. Classification of Head Injury",
+      "2. Primary versus Secondary Injury",
+      "3. Assessment",
+      "4. The Haematomas",
+      "5. Management of Severe Head Injury",
+      "6. Head Injury in Children",
+      "7. Spinal Injury — Assessment",
+      "8. Cord Syndromes",
+      "9. Management of Spinal Injury",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "hip-knee-foot-ankle.html",
+    "title": "The Hip, Knee, Foot and Ankle",
+    "subtitle": "Osteoarthritis of the hip and the arthroplasty that fixes it, avascular necrosis and hip fracture, knee osteoarthritis and arthroplasty, meniscal and ligament injury, and the forefoot, hindfoot and diabetic foot — Bailey &amp; Love 28e, Chapters 39–41.",
+    "breadcrumb": "orthopaedics / lower limb",
+    "sections": [
+      "1. The Hip — Osteoarthritis",
+      "2. Other Hip Conditions",
+      "3. The Knee — Osteoarthritis",
+      "4. Knee — Soft Tissue Injury",
+      "5. The Foot and Ankle",
+      "6. The Diabetic Foot",
+      "7. Paediatric Foot — Clubfoot",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "imaging-endoscopy-pathology.html",
     "title": "Diagnostic Imaging, Endoscopy and Tissue Diagnosis",
     "subtitle": "Choosing and interpreting the right modality, radiation dose and ALARA, contrast and MRI safety, the modern endoscopy unit from OGD to EUS and ERCP, and how a specimen becomes a diagnosis — frozen section, immunohistochemistry and molecular pathology — Bailey &amp; Love 28e, Chapters 8, 9 and 11.",
@@ -131,6 +206,38 @@
       "8. Clinical Consequences",
       "9. Managing the Response — ERAS",
       "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "msk-exam-sports-spine.html",
+    "title": "Musculoskeletal Examination, Sports Injury and the Spine",
+    "subtitle": "Look–feel–move and the special tests that make an orthopaedic diagnosis, the sports injuries that present to every clinic from ACL rupture to Achilles tendinopathy, and back pain with its red flags, disc prolapse, stenosis and deformity — Bailey &amp; Love 28e, Chapters 35–37.",
+    "breadcrumb": "orthopaedics / assessment &amp; spine",
+    "sections": [
+      "1. The Orthopaedic Consultation",
+      "2. Regional Special Tests",
+      "3. Sports Medicine",
+      "4. The Spine — History and Red Flags",
+      "5. Spinal Conditions",
+      "6. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "msk-tumours-infection-paediatric.html",
+    "title": "Musculoskeletal Tumours, Bone Infection and Paediatric Orthopaedics",
+    "subtitle": "The red flags of a bone or soft tissue sarcoma and the biopsy rule that decides the limb, osteomyelitis and septic arthritis, prosthetic joint infection, then the paediatric conditions every surgeon must recognise — DDH, Perthes, SUFE, clubfoot, cerebral palsy and rickets — Bailey &amp; Love 28e, Chapters 42–44.",
+    "breadcrumb": "orthopaedics / tumours, infection &amp; children",
+    "sections": [
+      "1. Bone Tumours",
+      "2. Soft Tissue Sarcoma",
+      "3. Acute Osteomyelitis and Septic Arthritis",
+      "4. Prosthetic Joint Infection",
+      "5. Paediatric Orthopaedics — Developmental Dysplasia of the Hip",
+      "6. Perthes Disease and SUFE",
+      "7. Other Paediatric Conditions",
+      "8. Rapid Recall"
     ],
     "pdf": ""
   },
@@ -295,6 +402,39 @@
       "8. Hydatid Disease",
       "9. Tuberculosis, Leprosy and Mycetoma",
       "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "torso-pelvic-maxillofacial-trauma.html",
+    "title": "Torso, Pelvic and Maxillofacial Trauma",
+    "subtitle": "Chest injuries from pneumothorax to aortic transection, blunt and penetrating abdominal trauma with the indications for laparotomy, pelvic fracture haemorrhage and the open abdomen — then facial fractures: Le Fort levels, zygomatic and orbital injuries, mandibular fixation and the airway that must come first — Bailey &amp; Love 28e, Chapters 29 and 31.",
+    "breadcrumb": "trauma / torso &amp; face",
+    "sections": [
+      "1. Thoracic Injury",
+      "2. Abdominal Trauma",
+      "3. Pelvic Trauma",
+      "4. Abdominal Compartment Syndrome",
+      "5. Maxillofacial Trauma — Priorities",
+      "6. Facial Fractures",
+      "7. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "upper-limb-orthopaedics.html",
+    "title": "The Upper Limb — Shoulder, Elbow, Wrist and Hand",
+    "subtitle": "Impingement and rotator cuff disease, frozen shoulder, instability and shoulder replacement, tennis and golfer's elbow, cubital and carpal tunnel syndrome, Dupuytren contracture, trigger finger and De Quervain, plus the hand fractures and tendon injuries that must be treated well the first time — Bailey &amp; Love 28e, Chapter 38.",
+    "breadcrumb": "orthopaedics / upper limb",
+    "sections": [
+      "1. The Shoulder",
+      "2. The Elbow",
+      "3. The Wrist and Hand — Compressive Neuropathies",
+      "4. Hand Conditions",
+      "5. Hand Fractures and Tendon Injuries",
+      "6. Tumours and Infections of the Hand",
+      "7. Rehabilitation",
+      "8. Rapid Recall"
     ],
     "pdf": ""
   },
