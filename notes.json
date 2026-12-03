@@ -1,0 +1,30 @@
+[
+  {
+    "file": "acute-appendicitis.html",
+    "title": "Acute Appendicitis",
+    "subtitle": "Anatomy, mechanism, bedside diagnosis and decisions",
+    "breadcrumb": "general surgery / acute abdomen",
+    "sections": [
+      "01. Why it matters",
+      "02. Mechanism",
+      "03. Assessment",
+      "04. Management",
+      "05. Exam matrix"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "shoulder-dislocation.html",
+    "title": "Shoulder Dislocation",
+    "subtitle": "Direction, the two lesions that cause recurrence, and reduction technique",
+    "breadcrumb": "orthopaedics / upper limb",
+    "sections": [
+      "01. Orientation",
+      "02. Mechanism and direction",
+      "03. Assessment",
+      "04. Reduction",
+      "05. Aftercare and recurrence"
+    ],
+    "pdf": ""
+  }
+]
