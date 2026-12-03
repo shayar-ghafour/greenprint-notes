@@ -14,6 +14,25 @@
     "pdf": ""
   },
   {
+    "file": "anaesthesia-pain.html",
+    "title": "Anaesthesia and Pain Relief",
+    "subtitle": "The anaesthetic triad, airway management from bag-mask to rapid sequence induction, the drugs that put patients to sleep and keep them paralysed, monitoring, spinal and epidural anaesthesia, local anaesthetic doses and toxicity, and the analgesic ladder from paracetamol to PCA — Bailey &amp; Love 28e, Chapter 23.",
+    "breadcrumb": "perioperative / anaesthesia",
+    "sections": [
+      "1. The Anaesthetic Triad",
+      "2. Preparation and Premedication",
+      "3. Airway Management",
+      "4. Drugs",
+      "5. Monitoring",
+      "6. Regional Anaesthesia",
+      "7. Postoperative Nausea and Vomiting",
+      "8. Pain — Physiology and Assessment",
+      "9. Analgesic Strategy",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "appendix-extended.html",
     "title": "The Vermiform Appendix & Acute Appendicitis",
     "subtitle": "A complete chapter on the appendix from the college lecture (Dr. Haider Abdulridha Baqer) with Bailey &amp; Love (Ch 76) depth — surgical anatomy and the tumour cell of origin, epidemiology, aetiology and the obstruction-to-perforation pathogenesis, the classic history and the position-based signs, the age-dependent differential diagnoses, investigations and the Alvarado (MANTRELS) score, non-operative management (uncomplicated appendicitis and the Ochsner–Sherren appendix-mass regime), open and laparoscopic appendicectomy with the incisions and operative problems, appendicitis in pregnancy, postoperative complications and the unwell-patient checklist, recurrent appendicitis, and appendiceal neoplasms with pseudomyxoma peritonei (NETs, LAMN/GCC, CRS+HIPEC).",
@@ -45,6 +64,208 @@
     "pdf": ""
   },
   {
+    "file": "audit-ethics-safety-global.html",
+    "title": "Audit, Evidence, Ethics, Patient Safety and Global Surgery",
+    "subtitle": "Audit versus research and how to read a paper, the four principles and the law of consent and capacity, human factors and the Swiss-cheese model, quality improvement, and surgery as a global public health good — Bailey &amp; Love 28e, Chapters 13–16.",
+    "breadcrumb": "professional practice / governance",
+    "sections": [
+      "1. Audit versus Research",
+      "2. Evidence and Statistics",
+      "3. Ethics — The Four Principles",
+      "4. Consent and Capacity",
+      "5. Other Ethical Terrain",
+      "6. Human Factors and Patient Safety",
+      "7. Quality Improvement",
+      "8. Global Surgery",
+      "9. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "basic-skills-minimal-access.html",
+    "title": "Basic Surgical Skills and Minimal Access Surgery",
+    "subtitle": "Scrubbing, gowning and gloving, instruments, sutures and knots, electrosurgery and haemostasis, drains, anastomoses — then the principles, ports, energy devices, ergonomics and complications of laparoscopic and robotic surgery — Bailey &amp; Love 28e, Chapters 7 and 10.",
+    "breadcrumb": "basic principles / operative technique",
+    "sections": [
+      "1. Theatre Discipline",
+      "2. Incisions and Access",
+      "3. Instruments",
+      "4. Sutures and Knots",
+      "5. Wound Closure and Drains",
+      "6. Principles of Minimal Access Surgery",
+      "7. Complications of Laparoscopy",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "imaging-endoscopy-pathology.html",
+    "title": "Diagnostic Imaging, Endoscopy and Tissue Diagnosis",
+    "subtitle": "Choosing and interpreting the right modality, radiation dose and ALARA, contrast and MRI safety, the modern endoscopy unit from OGD to EUS and ERCP, and how a specimen becomes a diagnosis — frozen section, immunohistochemistry and molecular pathology — Bailey &amp; Love 28e, Chapters 8, 9 and 11.",
+    "breadcrumb": "basic principles / diagnostics",
+    "sections": [
+      "1. Imaging — Choosing the Modality",
+      "2. Radiation and Safety",
+      "3. Interpreting an Image",
+      "4. Endoscopy — The Modern Unit",
+      "5. Procedures",
+      "6. The Specimen — From Biopsy to Diagnosis",
+      "7. Molecular Pathology",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "metabolic-response-injury.html",
+    "title": "The Metabolic Response to Injury",
+    "subtitle": "Cuthbertson's ebb and flow, the neuroendocrine and cytokine cascade, why the body cannibalises itself after major surgery, and how ERAS is designed to switch the response off — Bailey &amp; Love 28e, Chapter 1.",
+    "breadcrumb": "basic principles / metabolism",
+    "sections": [
+      "1. Why the Response Exists",
+      "2. The Afferent Limb — How the Body Senses Injury",
+      "3. The Efferent Limb — Neuroendocrine",
+      "4. Ebb and Flow — Cuthbertson's Two Phases",
+      "5. Substrate Metabolism",
+      "6. Body Composition and the Acute-Phase Response",
+      "7. Avoidable Factors That Compound the Response",
+      "8. Clinical Consequences",
+      "9. Managing the Response — ERAS",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "paediatric-surgery-neonatal.html",
+    "title": "Paediatric and Neonatal Surgery",
+    "subtitle": "Why children are not small adults — hernias and hydroceles, the acute scrotum, pyloric stenosis, intussusception, anorectal problems and paediatric tumours, then the neonatal surgical emergencies: oesophageal and duodenal atresia, malrotation, meconium ileus, Hirschsprung disease, imperforate anus, congenital diaphragmatic hernia and necrotising enterocolitis — Bailey &amp; Love 28e, Chapters 17–18.",
+    "breadcrumb": "paediatric surgery / general",
+    "sections": [
+      "1. Why Children Are Different",
+      "2. Inguinoscrotal Disorders",
+      "3. Common General Paediatric Surgery",
+      "4. Paediatric Surgical Oncology",
+      "5. Neonatal Physiology and the Principles of Neonatal Surgery",
+      "6. Neonatal Emergencies",
+      "7. Necrotising Enterocolitis and Short Bowel",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "paediatric-trauma-urology.html",
+    "title": "Trauma in Children and Paediatric Urology",
+    "subtitle": "The paediatric primary survey, non-accidental injury and non-operative management of solid organ injury — then the paediatric urinary tract: phimosis, hypospadias, undescended testis, vesicoureteric reflux, pelviureteric obstruction, posterior urethral valves, duplex systems, differences in sex development and paediatric stones and tumours — Bailey &amp; Love 28e, Chapters 19–20.",
+    "breadcrumb": "paediatric surgery / trauma &amp; urology",
+    "sections": [
+      "1. The Child in Trauma",
+      "2. Primary and Secondary Survey in Children",
+      "3. Definitive Management",
+      "4. Paediatric Urology — Applied Embryology",
+      "5. Penile and Foreskin Conditions",
+      "6. Undescended Testis and the Acute Scrotum",
+      "7. Urinary Tract Infection and Reflux",
+      "8. Obstruction",
+      "9. Differences in Sex Development",
+      "10. Other Paediatric Urology",
+      "11. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "postoperative-care-nutrition.html",
+    "title": "Postoperative Care, Nutrition and Fluid Therapy",
+    "subtitle": "NEWS and the recognition of the deteriorating patient, complications by system and by timing, ERAS and safe discharge — then nutritional screening, starvation physiology, refeeding syndrome, enteral versus parenteral feeding and the arithmetic of intravenous fluids — Bailey &amp; Love 28e, Chapters 24–25.",
+    "breadcrumb": "perioperative / recovery",
+    "sections": [
+      "1. Structured Postoperative Observation",
+      "2. Complications by Timing",
+      "3. System-by-System Problems",
+      "4. Enhanced Recovery and Discharge",
+      "5. Nutritional Assessment",
+      "6. The Physiology of Starvation",
+      "7. Nutritional Requirements",
+      "8. Routes of Support",
+      "9. Fluid and Electrolyte Therapy",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "preoperative-assessment-day-case.html",
+    "title": "Preoperative Assessment and Day Case Surgery",
+    "subtitle": "Risk stratification with ASA, POSSUM and CPET, the comorbidity checklist from cardiac stents to anticoagulants, prehabilitation and consent, emergency surgical assessment, and the selection, delivery and safety of day surgery — Bailey &amp; Love 28e, Chapters 21–22.",
+    "breadcrumb": "perioperative / assessment",
+    "sections": [
+      "1. The Purpose of Preoperative Assessment",
+      "2. History and Examination",
+      "3. Comorbidity Checklist",
+      "4. Risk Scoring",
+      "5. Investigations",
+      "6. Optimisation and Prehabilitation",
+      "7. Consent and Communication",
+      "8. Emergency Surgery",
+      "9. Day Case Surgery",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "principles-oncology.html",
+    "title": "Principles of Oncology",
+    "subtitle": "Carcinogenesis and the genetic model, tumour biology and metastasis, screening, TNM staging and the MDT, the four treatment modalities, and the principles of surgical oncology — margins, lymphadenectomy and the sentinel node — Bailey &amp; Love 28e, Chapter 12.",
+    "breadcrumb": "oncology / principles",
+    "sections": [
+      "1. What Cancer Is",
+      "2. Causes",
+      "3. Tumour Biology",
+      "4. Screening",
+      "5. Diagnosis and Staging",
+      "6. The Multidisciplinary Team",
+      "7. Treatment Modalities",
+      "8. Principles of Surgical Oncology",
+      "9. Oncological Emergencies",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "severe-trauma-primary-survey.html",
+    "title": "Severe Trauma — Systems, Primary Survey and Damage Control",
+    "subtitle": "The trimodal distribution of death, trauma systems and the team, the primary survey with resuscitative manoeuvres for each letter, the secondary and tertiary surveys, and damage-control surgery versus early total care — Bailey &amp; Love 28e, Chapters 26–27.",
+    "breadcrumb": "trauma / principles",
+    "sections": [
+      "1. The Magnitude of the Problem",
+      "2. The Trauma Team",
+      "3. The Primary Survey",
+      "4. Adjuncts to the Primary Survey",
+      "5. The Secondary Survey",
+      "6. Definitive Care and the Tertiary Survey",
+      "7. Damage Control Surgery versus Early Total Care",
+      "8. The Lethal Triad and Permissive Strategies",
+      "9. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "shock-haemorrhage-transfusion.html",
+    "title": "Shock, Haemorrhage and Transfusion",
+    "subtitle": "Oxygen delivery physiology, the four classes of shock, the ATLS classes of haemorrhage, end-points of resuscitation, trauma-induced coagulopathy, damage-control resuscitation and the components of blood — Bailey &amp; Love 28e, Chapter 2.",
+    "breadcrumb": "basic principles / shock",
+    "sections": [
+      "1. What Shock Is",
+      "2. Classification",
+      "3. Clinical Assessment",
+      "4. Classes of Haemorrhagic Shock",
+      "5. Monitoring and End-Points",
+      "6. Trauma-Induced Coagulopathy",
+      "7. Damage-Control Resuscitation",
+      "8. Transfusion",
+      "9. Shock of Other Causes",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "shoulder-dislocation.html",
     "title": "Shoulder Dislocation",
     "subtitle": "Direction, the two lesions that cause recurrence, and reduction technique",
@@ -55,6 +276,43 @@
       "03. Assessment",
       "04. Reduction",
       "05. Aftercare and recurrence"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "surgical-infection-tropical.html",
+    "title": "Surgical Infection and Tropical Infections",
+    "subtitle": "Sources and microbiology of surgical sepsis, surgical site infection and its prevention bundle, antimicrobial stewardship, and the parasitic and granulomatous infections a surgeon still meets — amoebiasis, ascariasis, hydatid, filariasis, leprosy, mycetoma, tuberculosis and typhoid — Bailey &amp; Love 28e, Chapters 5–6.",
+    "breadcrumb": "basic principles / infection",
+    "sections": [
+      "1. The Sources of Surgical Infection",
+      "2. Microbiology",
+      "3. Surgical Site Infection",
+      "4. Prevention — The Bundle",
+      "5. Treatment and Stewardship",
+      "6. Tropical Infections — Amoebiasis",
+      "7. Ascariasis and Other Helminths",
+      "8. Hydatid Disease",
+      "9. Tuberculosis, Leprosy and Mycetoma",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "wound-healing-tissue-engineering.html",
+    "title": "Wound Healing, Tissue Repair and Regenerative Therapy",
+    "subtitle": "The four phases of repair, primary and secondary intention, the factors that make a wound fail, scar management, and the tissue-engineering triad of cells, scaffolds and signals — Bailey &amp; Love 28e, Chapters 3–4.",
+    "breadcrumb": "basic principles / healing",
+    "sections": [
+      "1. The Normal Healing Sequence",
+      "2. Healing in Specific Tissues",
+      "3. Types of Wound Healing",
+      "4. Classification of Wounds",
+      "5. Wound Management",
+      "6. When Healing Fails",
+      "7. Abnormal Scars",
+      "8. Tissue Engineering — The Triad",
+      "9. Rapid Recall"
     ],
     "pdf": ""
   }
