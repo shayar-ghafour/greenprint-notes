@@ -42,3 +42,55 @@ repo directory directly.
 - Chapter first, components second: flowing prose, tables only for real comparison.
 - One idea per paragraph; explain *why*, not just *what*.
 - The same file prints correctly to A4 from any browser with background graphics on.
+
+## Bailey & Love 28e — the complete series
+
+All 92 chapters of *Bailey & Love's Short Practice of Surgery*, 28th edition, written up in book order. Related chapters are combined into one note; the appendix keeps its extended lecture-based note.
+
+Chapters covered: **92/92** — none missing
+
+| Chapters | Note |
+|---|---|
+| 1 | [The Metabolic Response to Injury](notes/metabolic-response-injury.html) |
+| 2 | [Shock, Haemorrhage and Transfusion](notes/shock-haemorrhage-transfusion.html) |
+| 3, 4 | [Wound Healing, Tissue Repair and Regenerative Therapy](notes/wound-healing-tissue-engineering.html) |
+| 5, 6 | [Surgical Infection and Tropical Infections](notes/surgical-infection-tropical.html) |
+| 7, 10 | [Basic Surgical Skills and Minimal Access Surgery](notes/basic-skills-minimal-access.html) |
+| 8, 9, 11 | [Diagnostic Imaging, Endoscopy and Tissue Diagnosis](notes/imaging-endoscopy-pathology.html) |
+| 12 | [Principles of Oncology](notes/principles-oncology.html) |
+| 13–16 | [Audit, Evidence, Ethics, Patient Safety and Global Surgery](notes/audit-ethics-safety-global.html) |
+| 17, 18 | [Paediatric and Neonatal Surgery](notes/paediatric-surgery-neonatal.html) |
+| 19, 20 | [Trauma in Children and Paediatric Urology](notes/paediatric-trauma-urology.html) |
+| 21, 22 | [Preoperative Assessment and Day Case Surgery](notes/preoperative-assessment-day-case.html) |
+| 23 | [Anaesthesia and Pain Relief](notes/anaesthesia-pain.html) |
+| 24, 25 | [Postoperative Care, Nutrition and Fluid Therapy](notes/postoperative-care-nutrition.html) |
+| 26, 27 | [Severe Trauma — Systems, Primary Survey and Damage Control](notes/severe-trauma-primary-survey.html) |
+| 28, 30 | [Traumatic Brain Injury and Spinal Trauma](notes/head-injury-spine-trauma.html) |
+| 29, 31 | [Torso, Pelvic and Maxillofacial Trauma](notes/torso-pelvic-maxillofacial-trauma.html) |
+| 32 | [Extremity Trauma and Fracture Management](notes/extremity-trauma.html) |
+| 33, 34 | [Disaster and Conflict Surgery](notes/disaster-conflict-surgery.html) |
+| 35–37 | [Musculoskeletal Examination, Sports Injury and the Spine](notes/msk-exam-sports-spine.html) |
+| 38 | [The Upper Limb — Shoulder, Elbow, Wrist and Hand](notes/upper-limb-orthopaedics.html) |
+| 39–41 | [The Hip, Knee, Foot and Ankle](notes/hip-knee-foot-ankle.html) |
+| 42–44 | [Musculoskeletal Tumours, Bone Infection and Paediatric Orthopaedics](notes/msk-tumours-infection-paediatric.html) |
+| 45, 46 | [Skin Lesions and Burns](notes/skin-burns.html) |
+| 47 | [Plastic and Reconstructive Surgery](notes/reconstructive-plastic-surgery.html) |
+| 48, 49 | [Cranial Neurosurgery and the Eye](notes/neurosurgery-eye-orbit.html) |
+| 50–52 | [Cleft Lip and Palate, ENT and the Neck](notes/cleft-ent-pharynx-neck.html) |
+| 53, 54 | [Oral Cavity Cancer and Salivary Gland Disease](notes/oral-cancer-salivary-glands.html) |
+| 55–57 | [Thyroid, Parathyroid and Adrenal Disease](notes/thyroid-parathyroid-adrenal.html) |
+| 58 | [The Breast](notes/the-breast.html) |
+| 59, 60 | [Cardiac Surgery and the Thorax](notes/cardiac-surgery-thorax.html) |
+| 61, 62 | [Arterial and Venous Disorders](notes/arterial-venous-disorders.html) |
+| 63–65 | [The Abdomen, Hernias and the Peritoneum](notes/abdominal-exam-hernia-peritoneum.html) |
+| 66 | [The Oesophagus](notes/oesophagus.html) |
+| 67, 68 | [The Stomach, Duodenum and Bariatric Surgery](notes/stomach-duodenum-bariatric.html) |
+| 69, 70 | [The Liver and Spleen](notes/liver-spleen.html) |
+| 71, 72 | [The Gallbladder, Bile Ducts and Pancreas](notes/gallbladder-pancreas.html) |
+| 73–75 | [The Small Intestine, Motility Disorders and Inflammatory Bowel Disease](notes/intestine-ibd.html) |
+| 76 | [The Vermiform Appendix & Acute Appendicitis](notes/appendix-extended.html) |
+| 77, 78 | [The Large Intestine and Intestinal Obstruction](notes/large-intestine-obstruction.html) |
+| 79, 80 | [The Rectum and Anus](notes/rectum-anus.html) |
+| 81–83 | [Urinary Symptoms, the Kidney, Ureter and Bladder](notes/urinary-tract.html) |
+| 84–87 | [Prostate, Male Genitalia and Gynaecology](notes/prostate-male-gynae.html) |
+| 88–92 | [Transplantation — Kidney, Liver, Pancreas, Intestine, Heart and Lung](notes/transplantation.html) |
