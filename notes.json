@@ -1,5 +1,22 @@
 [
   {
+    "file": "abdominal-exam-hernia-peritoneum.html",
+    "title": "The Abdomen, Hernias and the Peritoneum",
+    "subtitle": "Taking an abdominal history and examining the abdomen properly, the anatomy of the groin and the hernia types with their repair, and the peritoneum — peritonitis, abscess formation, mesenteric disease and the retroperitoneum — Bailey &amp; Love 28e, Chapters 63–65.",
+    "breadcrumb": "general surgery / abdomen &amp; abdominal wall",
+    "sections": [
+      "1. The Abdominal History",
+      "2. Examination of the Abdomen",
+      "3. The Groin — Anatomy",
+      "4. Herniae",
+      "5. Peritonitis",
+      "6. The Peritoneum, Mesentery and Omentum",
+      "7. Peritoneal Malignancy",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "acute-appendicitis.html",
     "title": "Acute Appendicitis",
     "subtitle": "Anatomy, mechanism, bedside diagnosis and decisions",
@@ -60,6 +77,24 @@
       "20. Exam Revision Matrix",
       "21. Rapid Recall Numbers",
       "22. Pearls"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "arterial-venous-disorders.html",
+    "title": "Arterial and Venous Disorders",
+    "subtitle": "Intermittent claudication and critical limb ischaemia, the six Ps of acute occlusion, aortic and popliteal aneurysm, amputation levels and the diabetic foot — then varicose veins, venous hypertension and ulceration, and venous thromboembolism from Wells score to anticoagulation — Bailey &amp; Love 28e, Chapters 61–62.",
+    "breadcrumb": "vascular / arterial &amp; venous",
+    "sections": [
+      "1. Atherosclerosis and the Vascular Patient",
+      "2. Chronic Limb Ischaemia",
+      "3. Acute Arterial Occlusion",
+      "4. Aneurysms",
+      "5. Other Arterial Conditions",
+      "6. Amputation",
+      "7. Venous Disease",
+      "8. Venous Thromboembolism",
+      "9. Rapid Recall"
     ],
     "pdf": ""
   },
@@ -173,6 +208,23 @@
     "pdf": ""
   },
   {
+    "file": "gallbladder-pancreas.html",
+    "title": "The Gallbladder, Bile Ducts and Pancreas",
+    "subtitle": "Gallstone disease from biliary colic to cholangitis, the cholecystectomy and its bile duct injury, cholangiocarcinoma and gallbladder cancer — then acute and chronic pancreatitis with severity scoring and the step-up approach, pseudocyst, and pancreatic cancer with the Whipple operation — Bailey &amp; Love 28e, Chapters 71–72.",
+    "breadcrumb": "hepatobiliary / biliary &amp; pancreas",
+    "sections": [
+      "1. Gallstones",
+      "2. Cholecystectomy",
+      "3. Other Biliary Disease",
+      "4. Biliary Tumours",
+      "5. Acute Pancreatitis",
+      "6. Chronic Pancreatitis",
+      "7. Pancreatic Cancer",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "head-injury-spine-trauma.html",
     "title": "Traumatic Brain Injury and Spinal Trauma",
     "subtitle": "GCS and the classification of head injury, primary and secondary brain injury, ICP and cerebral perfusion pressure, the haematomas that must be evacuated, and the parallel chapter on spinal column and cord injury — ASIA grading, cord syndromes, neurogenic versus spinal shock and the principles of immobilisation and fixation — Bailey &amp; Love 28e, Chapters 28 and 30.",
@@ -222,6 +274,24 @@
       "6. The Specimen — From Biopsy to Diagnosis",
       "7. Molecular Pathology",
       "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "liver-spleen.html",
+    "title": "The Liver and Spleen",
+    "subtitle": "Couinaud segments and the assessment of liver function, portal hypertension and its varices, liver trauma and abscess, hepatocellular carcinoma and colorectal metastases with the resection decisions — then the spleen: function, rupture, hypersplenism, splenectomy and the lifelong risk of encapsulated organisms — Bailey &amp; Love 28e, Chapters 69–70.",
+    "breadcrumb": "hepatobiliary / liver &amp; spleen",
+    "sections": [
+      "1. Liver Anatomy and Function",
+      "2. Assessing the Liver",
+      "3. Acute and Chronic Liver Disease",
+      "4. Portal Hypertension",
+      "5. Liver Trauma",
+      "6. Liver Infection and Cysts",
+      "7. Liver Tumours",
+      "8. The Spleen",
+      "9. Rapid Recall"
     ],
     "pdf": ""
   },
@@ -293,6 +363,23 @@
       "9. Visual Loss",
       "10. Orbital and Intraocular Tumours",
       "11. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "oesophagus.html",
+    "title": "The Oesophagus",
+    "subtitle": "Reflux and Barrett's oesophagus, achalasia and motility disorders, pharyngeal pouch, Boerhaave's perforation and caustic injury, foreign bodies — and oesophageal cancer with its staging, Ivor Lewis resection and palliation — Bailey &amp; Love 28e, Chapter 66.",
+    "breadcrumb": "upper GI / oesophagus",
+    "sections": [
+      "1. Anatomy and Physiology",
+      "2. Investigation",
+      "3. Gastro-oesophageal Reflux Disease",
+      "4. Achalasia and Motility Disorders",
+      "5. Diverticula",
+      "6. Perforation and Injury",
+      "7. Oesophageal Cancer",
+      "8. Rapid Recall"
     ],
     "pdf": ""
   },
@@ -493,6 +580,23 @@
       "9. Complications",
       "10. Rehabilitation",
       "11. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "stomach-duodenum-bariatric.html",
+    "title": "The Stomach, Duodenum and Bariatric Surgery",
+    "subtitle": "Acid physiology and Helicobacter pylori, peptic ulcer disease and its four complications, haematemesis and melaena, gastric outlet obstruction, gastric cancer and GIST — then obesity as a surgical disease: the sleeve, the bypass, the indications and the metabolic consequences — Bailey &amp; Love 28e, Chapters 67–68.",
+    "breadcrumb": "upper GI / stomach &amp; obesity",
+    "sections": [
+      "1. Anatomy and Physiology",
+      "2. Helicobacter pylori and Gastritis",
+      "3. Peptic Ulcer Disease",
+      "4. Upper GI Bleeding",
+      "5. Gastric Polyps and Tumours",
+      "6. Duodenal Disease",
+      "7. Bariatric and Metabolic Surgery",
+      "8. Rapid Recall"
     ],
     "pdf": ""
   },
