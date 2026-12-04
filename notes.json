@@ -99,6 +99,41 @@
     "pdf": ""
   },
   {
+    "file": "cardiac-surgery-thorax.html",
+    "title": "Cardiac Surgery and the Thorax",
+    "subtitle": "Bypass grafting, valve replacement, cardiopulmonary bypass and its consequences, aortic disease and cardiac arrest after surgery — then the thoracic surgeon's world: pleural disease and empyema, pneumothorax, lung cancer staging and resection, mediastinal masses, chest wall and diaphragm — Bailey &amp; Love 28e, Chapters 59–60.",
+    "breadcrumb": "cardiothoracic / cardiac &amp; thoracic",
+    "sections": [
+      "1. Cardiac Surgery — Bypass",
+      "2. Cardiopulmonary Bypass",
+      "3. Valve Disease",
+      "4. Other Cardiac Surgery",
+      "5. Thoracic Assessment",
+      "6. Pleural Disease",
+      "7. Lung Cancer",
+      "8. Other Thoracic Conditions",
+      "9. Chest Trauma Revisited",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "cleft-ent-pharynx-neck.html",
+    "title": "Cleft Lip and Palate, ENT and the Neck",
+    "subtitle": "Embryology and timing of cleft repair, otitis media and cholesteatoma, hearing loss and vertigo, epistaxis and rhinosinusitis, then the pharynx, larynx and neck — quinsy, stridor, hoarseness, laryngeal cancer, tracheostomy and the systematic approach to a neck lump — Bailey &amp; Love 28e, Chapters 50–52.",
+    "breadcrumb": "head &amp; neck / cleft, ENT &amp; neck",
+    "sections": [
+      "1. Cleft Lip and Palate",
+      "2. The Ear",
+      "3. The Nose and Sinuses",
+      "4. The Pharynx",
+      "5. The Larynx",
+      "6. The Neck — Lumps and Emergencies",
+      "7. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "disaster-conflict-surgery.html",
     "title": "Disaster and Conflict Surgery",
     "subtitle": "Mass casualty triage, the epidemiology of disasters, crush syndrome and blast injury, and the principles of war surgery — wound ballistics, wound excision and delayed closure, damage control, massive transfusion and the ethics of scarce resources — Bailey &amp; Love 28e, Chapters 33–34.",
@@ -242,6 +277,43 @@
     "pdf": ""
   },
   {
+    "file": "neurosurgery-eye-orbit.html",
+    "title": "Cranial Neurosurgery and the Eye",
+    "subtitle": "Raised intracranial pressure and hydrocephalus, intracranial abscess and empyema, subarachnoid haemorrhage and aneurysms, the gliomas and meningiomas, functional neurosurgery — then the acute red eye, chemical injury, painless visual loss, retinoblastoma and melanoma, and the orbital swellings that cross into neurosurgery — Bailey &amp; Love 28e, Chapters 48–49.",
+    "breadcrumb": "head &amp; neck / neurosurgery &amp; eye",
+    "sections": [
+      "1. Raised Intracranial Pressure",
+      "2. Hydrocephalus",
+      "3. Intracranial Infection",
+      "4. Vascular Neurosurgery",
+      "5. Brain Tumours",
+      "6. Paediatric and Functional Neurosurgery",
+      "7. The Eye — Anatomy and Examination",
+      "8. The Acute Red Eye",
+      "9. Visual Loss",
+      "10. Orbital and Intraocular Tumours",
+      "11. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "oral-cancer-salivary-glands.html",
+    "title": "Oral Cavity Cancer and Salivary Gland Disease",
+    "subtitle": "The non-healing oral ulcer, the subsites and their lymphatic drainage, staging and the neck dissection, mandibular resection and reconstruction — then salivary gland anatomy, stones and sialadenitis, pleomorphic adenoma, Warthin tumour, mucoepidermoid and adenoid cystic carcinoma, and the facial nerve that dictates the operation — Bailey &amp; Love 28e, Chapters 53–54.",
+    "breadcrumb": "head &amp; neck / oral &amp; salivary",
+    "sections": [
+      "1. Oral Cavity Cancer — Epidemiology",
+      "2. Subsites and Spread",
+      "3. Presentation and Diagnosis",
+      "4. Management",
+      "5. Salivary Glands — Anatomy",
+      "6. Non-Neoplastic Salivary Disease",
+      "7. Salivary Neoplasms",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "paediatric-surgery-neonatal.html",
     "title": "Paediatric and Neonatal Surgery",
     "subtitle": "Why children are not small adults — hernias and hydroceles, the acute scrotum, pyloric stenosis, intussusception, anorectal problems and paediatric tumours, then the neonatal surgical emergencies: oesophageal and duodenal atresia, malrotation, meconium ileus, Hirschsprung disease, imperforate anus, congenital diaphragmatic hernia and necrotising enterocolitis — Bailey &amp; Love 28e, Chapters 17–18.",
@@ -336,6 +408,24 @@
     "pdf": ""
   },
   {
+    "file": "reconstructive-plastic-surgery.html",
+    "title": "Plastic and Reconstructive Surgery",
+    "subtitle": "Skin blood supply and the angiosome concept, grafts versus flaps, the local flap alphabet from Z-plasty to rhomboid, microsurgery and free tissue transfer, flap monitoring and leech therapy — the reconstructive ladder in practice — Bailey &amp; Love 28e, Chapter 47.",
+    "breadcrumb": "plastic surgery / reconstruction",
+    "sections": [
+      "1. What Plastic Surgery Is",
+      "2. Surgical Anatomy of the Skin",
+      "3. Grafts",
+      "4. Flaps",
+      "5. Regional and Free Flaps",
+      "6. Flap Monitoring and Salvage",
+      "7. Special Areas",
+      "8. Adjuncts",
+      "9. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "severe-trauma-primary-survey.html",
     "title": "Severe Trauma — Systems, Primary Survey and Damage Control",
     "subtitle": "The trimodal distribution of death, trauma systems and the team, the primary survey with resuscitative manoeuvres for each letter, the secondary and tertiary surveys, and damage-control surgery versus early total care — Bailey &amp; Love 28e, Chapters 26–27.",
@@ -387,6 +477,26 @@
     "pdf": ""
   },
   {
+    "file": "skin-burns.html",
+    "title": "Skin Lesions and Burns",
+    "subtitle": "Benign and malignant skin tumours with the ABCDE and Breslow rules, vascular anomalies, leg ulcers and Marjolin's ulcer — then burns: the pathophysiology of the burn wound, airway and inhalation injury, the rule of nines and fluid resuscitation, escharotomy, grafting and the long rehabilitation — Bailey &amp; Love 28e, Chapters 45–46.",
+    "breadcrumb": "plastic surgery / skin &amp; burns",
+    "sections": [
+      "1. Skin — Function and Failure",
+      "2. Benign Skin Lesions",
+      "3. Skin Cancer",
+      "4. Vascular Anomalies",
+      "5. Leg Ulcers",
+      "6. Burns — Pathophysiology",
+      "7. Assessment of the Burn",
+      "8. Resuscitation",
+      "9. Complications",
+      "10. Rehabilitation",
+      "11. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "surgical-infection-tropical.html",
     "title": "Surgical Infection and Tropical Infections",
     "subtitle": "Sources and microbiology of surgical sepsis, surgical site infection and its prevention bundle, antimicrobial stewardship, and the parasitic and granulomatous infections a surgeon still meets — amoebiasis, ascariasis, hydatid, filariasis, leprosy, mycetoma, tuberculosis and typhoid — Bailey &amp; Love 28e, Chapters 5–6.",
@@ -402,6 +512,45 @@
       "8. Hydatid Disease",
       "9. Tuberculosis, Leprosy and Mycetoma",
       "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "the-breast.html",
+    "title": "The Breast",
+    "subtitle": "Triple assessment and the triple test score, benign breast disease from fibroadenoma to mastitis, DCIS, the molecular subtypes of invasive carcinoma with their receptors, breast-conserving surgery, mastectomy, sentinel node biopsy and the axilla, and the systemic therapies that changed survival — Bailey &amp; Love 28e, Chapter 58.",
+    "breadcrumb": "breast / disease",
+    "sections": [
+      "1. Anatomy and Physiology",
+      "2. Assessment — Triple Assessment",
+      "3. Benign Breast Disease",
+      "4. Nipple Discharge",
+      "5. DCIS and LCIS",
+      "6. Invasive Breast Cancer",
+      "7. Staging and Treatment",
+      "8. Special Situations",
+      "9. Complications and Follow-Up",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "thyroid-parathyroid-adrenal.html",
+    "title": "Thyroid, Parathyroid and Adrenal Disease",
+    "subtitle": "Goitre and hyperthyroidism, the solitary nodule and FNA, papillary, follicular, medullary and anaplastic cancer with the complications of thyroidectomy — then primary hyperparathyroidism and its \"stones, bones, groans and moans\", adrenal incidentaloma, Cushing's, Conn's, phaeochromocytoma and the MEN syndromes — Bailey &amp; Love 28e, Chapters 55–57.",
+    "breadcrumb": "endocrine / thyroid, parathyroid &amp; adrenal",
+    "sections": [
+      "1. Thyroid — Anatomy and Physiology",
+      "2. Goitre",
+      "3. Hyperthyroidism",
+      "4. The Solitary Thyroid Nodule",
+      "5. Thyroid Cancer",
+      "6. Thyroidectomy and its Complications",
+      "7. Parathyroid — Primary Hyperparathyroidism",
+      "8. Secondary and Tertiary Hyperparathyroidism",
+      "9. The Adrenal Glands",
+      "10. MEN Syndromes and Neuroendocrine Tumours",
+      "11. Rapid Recall"
     ],
     "pdf": ""
   },
