@@ -278,6 +278,39 @@
     "pdf": ""
   },
   {
+    "file": "intestine-ibd.html",
+    "title": "The Small Intestine, Motility Disorders and Inflammatory Bowel Disease",
+    "subtitle": "Ileus and pseudo-obstruction, IBS and megacolon, the small bowel from infective enteritis to tumour, malabsorption, fistula and short bowel — then ulcerative colitis and Crohn's disease: the differences that decide the operation, acute severe colitis, cancer surveillance and the pouch — Bailey &amp; Love 28e, Chapters 73–75.",
+    "breadcrumb": "lower GI / intestine &amp; IBD",
+    "sections": [
+      "1. Ileus and Pseudo-obstruction",
+      "2. The Small Intestine",
+      "3. Inflammatory Bowel Disease — Distinguishing the Two",
+      "4. Ulcerative Colitis",
+      "5. Crohn's Disease",
+      "6. Extraintestinal and Systemic Features",
+      "7. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "large-intestine-obstruction.html",
+    "title": "The Large Intestine and Intestinal Obstruction",
+    "subtitle": "Colorectal cancer and its presentation by site, polyps and the hereditary syndromes, diverticular disease and Hinchey staging, volvulus and ischaemic colitis, stomas — then intestinal obstruction from the pathophysiology of strangulation to the practical management of adhesions and large bowel obstruction — Bailey &amp; Love 28e, Chapters 77–78.",
+    "breadcrumb": "lower GI / colon &amp; obstruction",
+    "sections": [
+      "1. The Colon — Anatomy and Physiology",
+      "2. Colorectal Cancer",
+      "3. Polyps and Hereditary Syndromes",
+      "4. Diverticular Disease",
+      "5. Volvulus, Ischaemia and Other Conditions",
+      "6. Intestinal Obstruction",
+      "7. Large Bowel Obstruction",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "liver-spleen.html",
     "title": "The Liver and Spleen",
     "subtitle": "Couinaud segments and the assessment of liver function, portal hypertension and its varices, liver trauma and abscess, hepatocellular carcinoma and colorectal metastases with the resection decisions — then the spleen: function, rupture, hypersplenism, splenectomy and the lifelong risk of encapsulated organisms — Bailey &amp; Love 28e, Chapters 69–70.",
@@ -495,6 +528,23 @@
     "pdf": ""
   },
   {
+    "file": "prostate-male-gynae.html",
+    "title": "Prostate, Male Genitalia and Gynaecology",
+    "subtitle": "BPH and the IPSS, prostate cancer from PSA to radical prostatectomy, prostatitis and urethral stricture, phimosis, priapism, Peyronie's and penile cancer, testicular tumours and torsion — then the gynaecological emergencies and tumours that present to a general surgeon — Bailey &amp; Love 28e, Chapters 84–87.",
+    "breadcrumb": "urology / male &amp; gynaecology",
+    "sections": [
+      "1. Benign Prostatic Hyperplasia",
+      "2. Prostate Cancer",
+      "3. Prostatitis and the Urethra",
+      "4. The Penis",
+      "5. The Testis and Scrotum",
+      "6. Gynaecological Emergencies",
+      "7. Gynaecological Conditions and Tumours",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "reconstructive-plastic-surgery.html",
     "title": "Plastic and Reconstructive Surgery",
     "subtitle": "Skin blood supply and the angiosome concept, grafts versus flaps, the local flap alphabet from Z-plasty to rhomboid, microsurgery and free tissue transfer, flap monitoring and leech therapy — the reconstructive ladder in practice — Bailey &amp; Love 28e, Chapter 47.",
@@ -508,6 +558,24 @@
       "6. Flap Monitoring and Salvage",
       "7. Special Areas",
       "8. Adjuncts",
+      "9. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "rectum-anus.html",
+    "title": "The Rectum and Anus",
+    "subtitle": "Rectal bleeding and its differential, haemorrhoids and their treatment by grade, anal fissure, abscess and fistula with Goodsall's rule, pilonidal disease, prolapse and incontinence — then rectal cancer with neoadjuvant therapy and total mesorectal excision, and anal cancer treated by chemoradiotherapy — Bailey &amp; Love 28e, Chapters 79–80.",
+    "breadcrumb": "lower GI / rectum &amp; anus",
+    "sections": [
+      "1. Anatomy",
+      "2. Rectal Bleeding",
+      "3. Haemorrhoids",
+      "4. Anal Fissure",
+      "5. Anorectal Abscess and Fistula",
+      "6. Other Anal Conditions",
+      "7. Rectal Cancer",
+      "8. Anal Canal Cancer",
       "9. Rapid Recall"
     ],
     "pdf": ""
@@ -675,6 +743,25 @@
     "pdf": ""
   },
   {
+    "file": "transplantation.html",
+    "title": "Transplantation — Kidney, Liver, Pancreas, Intestine, Heart and Lung",
+    "subtitle": "Organ donation and brain death, ischaemia–reperfusion and preservation, HLA matching and the four types of rejection, immunosuppression and its price — then the individual organs: kidney, liver, pancreas, intestine, heart and lung, their indications, operations and complications — Bailey &amp; Love 28e, Chapters 88–92.",
+    "breadcrumb": "transplantation / principles &amp; organs",
+    "sections": [
+      "1. Organ Donation",
+      "2. Immunology of Transplant",
+      "3. Immunosuppression",
+      "4. Kidney Transplantation",
+      "5. Liver Transplantation",
+      "6. Pancreas Transplantation",
+      "7. Intestinal and Multivisceral Transplantation",
+      "8. Heart and Lung Transplantation",
+      "9. Long-Term Care",
+      "10. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
     "file": "upper-limb-orthopaedics.html",
     "title": "The Upper Limb — Shoulder, Elbow, Wrist and Hand",
     "subtitle": "Impingement and rotator cuff disease, frozen shoulder, instability and shoulder replacement, tennis and golfer's elbow, cubital and carpal tunnel syndrome, Dupuytren contracture, trigger finger and De Quervain, plus the hand fractures and tendon injuries that must be treated well the first time — Bailey &amp; Love 28e, Chapter 38.",
@@ -687,6 +774,23 @@
       "5. Hand Fractures and Tendon Injuries",
       "6. Tumours and Infections of the Hand",
       "7. Rehabilitation",
+      "8. Rapid Recall"
+    ],
+    "pdf": ""
+  },
+  {
+    "file": "urinary-tract.html",
+    "title": "Urinary Symptoms, the Kidney, Ureter and Bladder",
+    "subtitle": "LUTS and painless haematuria, the investigation of the urinary tract, stones and renal colic, infection, renal cell carcinoma and upper tract urothelial cancer, bladder cancer from TURBT to cystectomy, incontinence, retention and the neuropathic bladder — Bailey &amp; Love 28e, Chapters 81–83.",
+    "breadcrumb": "urology / upper &amp; lower tract",
+    "sections": [
+      "1. Urinary Symptoms",
+      "2. Investigation",
+      "3. Urinary Stones",
+      "4. Urinary Infection",
+      "5. The Kidney and Ureter",
+      "6. The Bladder",
+      "7. Incontinence and Retention",
       "8. Rapid Recall"
     ],
     "pdf": ""
